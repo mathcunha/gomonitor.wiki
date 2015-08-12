@@ -3,7 +3,7 @@
 ### Step 1. Install sysstat
     sudo apt-get install sysstat
 ### Step 2. Install Logstash
-    instructions can be found here https://www.elastic.co/downloads/logstash
+    instructions can be found at https://www.elastic.co/downloads/logstash
 
 ## Apache Config
 ### Step 1. change access logging settings
